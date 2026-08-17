@@ -1,12 +1,12 @@
-# GreenDew Botanicals Website
+# Genzgreen Website
 
-Rebranded responsive static-exported Next.js App Router website for **GreenDew Botanicals** (formerly *Verdant Agro Exports*).
+Rebranded responsive static-exported Next.js App Router website for **Genzgreen** (formerly *Verdant Agro Exports*).
 
 ## Project Setup & Configuration
 
 This project contains precompiled static export files. The codebase is optimized for:
-- Root-relative subpath routing under `/greendew` to support GitHub Pages out of the box.
-- Custom domain branding for `greendewbotanicals.com`.
+- Root-relative subpath routing under `/genzgreen` to support GitHub Pages out of the box.
+- Custom domain branding for `genzgreen.com`.
 - Unix LF newline compliance, stripped BOM characters, and a global capturing click interceptor to bypass Next.js client-side routing exceptions on subpath deployments.
 
 ## Getting Started Locally
@@ -18,14 +18,14 @@ If you have Node.js installed, serve the directory directly using `serve` via `n
 ```bash
 npx serve
 ```
-This will host the site locally. Open the provided link adding `/greendew/` to the path (e.g., `http://localhost:3000/greendew/`).
+This will host the site locally. Open the provided link adding `/genzgreen/` to the path (e.g., `http://localhost:3000/genzgreen/`).
 
 ### Method 2: Using Python
 If you have Python installed, run the HTTP server module:
 ```bash
 python -m http.server 8000
 ```
-Then visit `http://localhost:8000/greendew/`.
+Then visit `http://localhost:8000/genzgreen/`.
 
 ---
 
@@ -36,7 +36,7 @@ To push this directory to your remote repository:
 ```bash
 git init
 git add .
-git commit -m "Initialize GreenDew Botanicals website with rebranded details and routing fixes"
+git commit -m "Initialize Genzgreen website with rebranded details and routing fixes"
 ```
 
 ### Step 2: Push to GitHub
@@ -58,7 +58,7 @@ git push -u origin main
 
 ### Step 4: Deploying on Vercel
 1. Log in to Vercel and import the repository (`ashwinnithi/greendew`).
-2. The included `vercel.json` contains configuration rewrites that automatically redirect the `/greendew` assets and links to the root path on Vercel.
+2. The included `vercel.json` contains configuration rewrites that automatically redirect the `/genzgreen` assets and links to the root path on Vercel.
 3. In the project import screen, under **Build & Development Settings**:
    - Change the **Framework Preset** to **Other** (since this is a pre-compiled static export project).
 4. Click **Deploy**. Vercel will instantly host your static site at the root domain!

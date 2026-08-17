@@ -3,7 +3,7 @@
   "trailingSlash": false,
   "rewrites": [
     {
-      "source": "/greendew/:path*",
+      "source": "/genzgreen/:path*",
       "destination": "/:path*"
     }
   ]
