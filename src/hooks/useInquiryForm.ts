@@ -77,7 +77,7 @@ export function useInquiryForm(): UseInquiryFormReturn {
         throw new Error(`HTTP Error Status: ${response.status}`);
       }
     } catch (err: any) {
-      setError(err?.message || "Something went wrong. Please try again.");
+      setError("We couldn't submit your enquiry right now. Please try again or contact us directly.");
       setSuccess(false);
       setLoading(false);
       return false;
