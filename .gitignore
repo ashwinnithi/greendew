@@ -27,11 +27,6 @@ chrome-profile/
 chrome-profile-*/
 chrome_debug.log
 
-# Sibling duplicate directories
-repo/
-Product_listing_site_real_bak/
-Product_listing_site_temp/
-
 # OS Files
 .DS_Store
 Thumbs.db
